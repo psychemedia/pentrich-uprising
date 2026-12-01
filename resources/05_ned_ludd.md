@@ -8,8 +8,7 @@ So let's start with the myth, and the character of "Ned Ludd", or as he was prop
 
 ```{admonition} Ned Ludd, 1811
 :class: dropdown
-https://www.britishnewspaperarchive.co.uk/viewer/bl/0001100/18111220/022/0003
-Nottingham Review - Friday 20 December 1811
+In *Nottingham Review*, [Friday 20 December 1811](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001100/18111220/022/0003).
 
 NED LUDD.
 
