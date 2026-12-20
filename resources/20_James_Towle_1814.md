@@ -24,14 +24,13 @@ The reporting also gives us an insight into the opposing views of the pro-Govern
 >
 > And then, three workshops are attacked: Thomas Ford's and James Smith's, both in the parish of Basford; and Thomas Garton's, in New Basford.
 
-TO DO
+# Counteracting the Frame-breakers
 
+Faced with a resurgence in attacks on manufacturers, the masters and manufacturers combined to put in place measures against the actions of the illegal combination of Luddites.
 
-https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140701&page=3
-
-Nottingham Review
-
-Published Friday, 1 July 1814
+```{admonition} Society for Prosecuting Frame-breakers, July 1814
+:class: dropdown
+In *Nottingham Review*, [Friday, 1 July 1814, p3](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140701&page=3).
 
 Society for Prosecuting Frame-breakers.
 
@@ -67,17 +66,16 @@ By Order,
 GEO. SCULTHORPE,  
 Clerk to the said Justices.  
 Nottingham, June 27, 1814.
+```
 
+The combination of the workers was deemed illegal under the Combination Act 1799 (39 Geo. 3. c. 81).
 
+```{admonition} An act to prevent unlawful combinations of workmen, July 1799
+:class: dropdown
 
-TH: law referred to is the Combination Act 1799 (39 Geo. 3. c. 81)
-
-https://archive.org/details/statutesatlarge68britgoog/page/342/mode/2up?q=combination
-C A P. LXXXI.
-
-An act to prevent unlawful combinations of workmen. July 12, 1799, pp342-351
-
-C A P. LXXXI.
+An act to prevent unlawful combinations of workmen. July 12, 1799, [39 Geo. 3. c. 81](https://archive.org/details/statutesatlarge68britgoog/page/342/mode/2up?q=combination), pp342-351.
+ 
+CAP. LXXXI.
 
 *WHEREAS great numbers of journeymen manufacturers and workmen in various parts of this kingdom have, by un lawful meetings and combinations, endeavoured to obtain advance of their wages, and to effectuate other illegal purposes; and the laws at present in force against such unlawful conduct have been found to be inadequate to the suppression thereof, whereby it is became necessary that more effectual provision should be made against such unlawful combinations; and for preventing such unlawful practices in future, and for bringing such offenders to more speedy and exemplary justice*: may it please your Majesty that it may be enacted; and be it enacted by the King's most excellent majesty, by and with the advice and consent of the lords spiritual and temporal, and commons, in this present parliament assembled, and by the authority of the same, That, from and after the passing of this act, all contracts, covenants, and agreements whatsoever, in writing, or or not in writing, at any time or times heretofore made or entered into by or between any journeymen manufacturers or other workmen, or other persons within this kingdom, for obtaining an advance of wages of them, or any of them, or any other journeymen manufacturers or workmen, or other persons in any manufacture, trade, or business, or for lessening or altering their or any of their usual hours or time of working, or for decreasing the quantity of work, or for preventing or hindering any person or persons from employing whomsoever he, she, or they so think proper to employ in his, her, or their manufacture, trade or business, or for controlling or anyway affecting any person or persons carrying on any manufacture, trade, or business, in or conduct or management thereof, shall be, and the same are hereby declared to be illegal, null, and void, to all intents and purposes whatsoever.
 
@@ -134,69 +132,68 @@ WHEREAS *C. D.* hath been duly summoned to appear and give evidence before me [*
 Given under my [*or* our] hand [*or* hands] this \_\_\_ day of \_\_\_ in the year of our Lord \_\_\_.
 
 This commitment to be directed to the proper peace officer and the gaoler or keeper of the prison.
- 
+```
 
-https://archive.org/details/statutesatlarge68britgoog/page/308/mode/2up?q=combination
-; act for the more effectual suppression of societies established for seditious and treasonable purposes ; and far better preventing treasonable and seditious practices. — [July 12, 1799.] cap. 79, pp309-325 
+*Around the same time, another piece of legislation had also been enacted, the "Unlawful Societies Act", that sought to limit the activity of societies and the publication of anything deemed seditious or treasonable.*
 
-CAP. LXXIX.
-Unlawful Societies Act,  in part Regualted publishing
+> An act for the more effectual suppression of societies established for seditious and treasonable purposes ; and for better preventing treasonable and seditious practices. — [July 12, 1799.] [cap. 79](https://archive.org/details/statutesatlarge68britgoog/page/308/mode/2up?q=combination), pp309-325.
 
+## The Luddite Attacks Continue
+
+At the start of July, peace was proclaimed in respect of the war with TO DO
 
 https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140701&page=4
-
-Proclamation of the PEace between England and France; Peace Balls and feasts
-
+Proclamation of the Peace between England and France; Peace Balls and feasts
 
 
-https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140715&page=4
-Nottingham Review
+But the attacks at home continued.
 
-Published Friday, 15 July 1814
+```{admonition} Six frames broken, July 1814
+:class: dropdown
+In *Nottingham Review*, [Friday, 15 July 1814, p4](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140715&page=4).
 
 A framework knitter's shop at Barwell, in the county of Leicester, was feloniously entered on Monday night, the 4th instant, by some persons unknown, who broke six stocking frames belonging to Mr. Parker, of that place.
+```
 
-https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140729&page=4
-Nottingham Review
+Further attacks followed later that same month.
 
-Published Friday, 29 July 1814
+```{admonition} Three more daring acts of frame-breaking, July 1814
+:class: dropdown
+In *Nottingham Review*, [Friday, 29 July 1814, p4](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140729&page=4). 
 
 It is with sincere regret that we have to record three daring acts of frame-breaking, which were perpetrated last Tuesday night. Surely the perpetrators of these deeds are governed by some demon's influence, thus to violate every principle of sound policy as well as the law. For though, as the learned Judge Bailey said, on the trial of Carnel and Maples, there is not the same degree of moral torpitude attached to the crime of frame-breaking, as there is to those crimes which are committed for the sake of plunder; yet this may ultimately lead to consequences, far more destructive in their issue, than those which are marked with a deeper shade of guilt. There is such danger too of the practice of making a forcible entrance into dwelling-houses in the night, (though that be on the assumed, yet false, ground of retributive vengeance,) rendering the crime familiar to the mind; and thereby engendering a propensity to the commission of every sort of plunder and outrage. We are justified in this remark, as well from the bias of the mind becoming demoralised by a train of disobedience to the law, as from the fact of several pieces of net having been taken away on the occasions we are about to relate; that being a practice which the frame-breakers rarely adopted in the early stage of their depredations...- Between twelve and one o'clock on Tuesday night, a party, supposed to he numerous, forced their way into the house of Mr. Hooton, of Old Snenton; and besides demolishing four excellent point net frames, belonging to Mr. T. Haines, they took away, as we are informed, about seventeen yards of net.— They then proceeded to the house of John Cooper, of New Snenton, who unfortunately happened to be ill in bed; and, after having forced the dour, they went into the workshop and demolished one of the most valuable point net frames ever made, which belongs to Mr. Stenson. The frame was an extraordinary width; and will cost about 70*l.* to put in a working state. From Snenton the depredators proceeded to Commerce-row, in this town, near the Bugle Horn, to the house of one who works as a journeyman to Mr. J. Woodward, the latter accommodating him by letting him have his frame at home, and another for the sake of company in the shop. The frame-breakers demanded admission, as they said, for the purpose of breaking two of Mr. T. Haines's frames. In vain did the man protest, that none of Mr. Haines's frames were there; for, with imprecations of no common kind, they said they knew he spoke falsely; and therefore proceeded to demolish the frames, which they completely effected. Neither of them belonged to Mr. Haines, nor had either of them been at work at a reduced price. Not content with this spoilation, the depredators took away six yards of net, a spindle-bar, and a bobbin of silk.
+```
 
+And a PS.
+
+```{admonition} Not just frame-breaking — wanton mischief too, August 1814
+:class: dropdown
+In *Nottingham Review*, [Friday, 5 August 1814, p4](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140805&page=4).
+
+In our account, last week, of the violence committed by the framebreakers at Kelsall's house, in Commerce-row, we omitted to mention, that the depredators added wanton mischief to their other crimes, by breaking open a common cupboard, and otherwise damaging his furniture to the amount of five pounds.
+```
 
 ![National Library of Scotland, OS map, c. 1850](images/nls_map_sneinton_bw.png)
 
+For the several properties attacked at the end of July, the Society for Prosecuting Framebreakers were quick to advertise a reward for information leading to the arrest of those responsible.
 
-TO DO
+```{admonition} Circumstances peculiarly calculated to cause Intimidation, August 1814
+:class: dropdown
 
-https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140805&page=1&article=003&stringtohighlight=breaking
-
-Nottingham Review
-
-Published Friday, 5 August 1814
+In *Nottingham Review*, [Friday, 5 August 1814, p1](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140805&page=1&article=003&stringtohighlight=breaking)
 
 SOCIETY FOR PROSECUTING FRAMEBREAKERS.
 
-Whereas on the Night of Tuesday the 26th or the Morning of Wednesday the 27th Day of July, one Frame the Property of Messrs. Holmes, Edenborough, and Co. situate in the House of John Cooper, in Sneinton, in the County of Nottingham; and Four other Frames, the Property of Thoas Hayne and Co. situate the house of Thomas Hooton, in Sneinton aforesaid; and Two other Frames, the Property respectively of Joseph Harvey, and Thomas and George Cartwright, situate in the House of Samuel Kelsall, in this Town, were broken and in great Measure destroyed, by a lawless and riotous Mob, who being armed with offensive Weapons, with Circumstances peculialry calculated to cause Intimidation, forcibly, feloniously, and burglariously entered the respective dwelling Houses in which the Frames were situated, and by force destroyed the same.
+Whereas on the Night of Tuesday the 26th or the Morning of Wednesday the 27th Day of July, one Frame the Property of Messrs. Holmes, Edenborough, and Co. situate in the House of John Cooper, in Sneinton, in the County of Nottingham; and Four other Frames, the Property of Thomas Hayne and Co. situate the house of Thomas Hooton, in Sneinton aforesaid; and Two other Frames, the Property respectively of Joseph Harvey, and Thomas and George Cartwright, situate in the House of Samuel Kelsall, in this Town, were broken and in great Measure destroyed, by a lawless and riotous Mob, who being armed with offensive Weapons, with Circumstances peculiarly calculated to cause Intimidation, forcibly, feloniously, and burglariously entered the respective dwelling Houses in which the Frames were situated, and by force destroyed the same.
 
 I am directed by the Society, lately instituted for prosecuting Framebreakers, TO GIVE NOTICE, that Three distinct Rewards of £100. each will be given, and paid by me, to any Person or Persons who shall give such Information as may lead to the Conviction of any one, or more of the principal Felons concerned in the burglarious breaking into any one, and each of the Houses of the said John Cooper, Thomas Hooton and Samuel Kelsall, or the the Conviction of any one or more of the Principals, or Accessories, to the Destruction of any one or more of the Frames so feloniously demolished, at each of the said Houses. And any one or more of the Accomplices in such Burglaries or Felonies, if permitted to give evidence against the Principal or Principals, shall be entitled to his Pardon, and the same Reward to be paid by me, on the Conviction of any one or more of the Principals therein.
 
 By Order,  
 GEO. COLDHAM, Secretary.  
 Nottingham, 28th July, 1814.
+```
 
-TO DO
-
-https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140805&page=4
-Nottingham Review
-
-Published Friday, 5 August 1814
-
-In our account, last week, of the violence committed by thy framebreakers at Kelsall's house, in Commerce-row, we omitted to mention, that the depredators added wanton mischief to their other crimes, by breaking open a common cupboard, and otherwise damaging his furniture to the amount of five pounds.
-
-TO DO
-
-In the days before Ring doorbells and electronic security alarms, how else would an alarm be raised than through the use of *rattles*.
+But clearly, more creative thinking was required if the manufacturers were to protect their premises. So in the days before Ring doorbells and electronic security alarms, how else would an alarm be raised than other than through the use of *rattles*.
 
 ```{admonition} In need of alarms? September 1814
 :class: dropdown
@@ -214,31 +211,12 @@ After the spoilation was committed at Smith's the framebreakers proceeded to the
 
 ![National Library of Scotland, O/S map, c.1850, north-western hinterland of Nottingham](images/nls_map_around_nottingham_bw.png)
 
-
-
-
-TO DO what is the Review comment????
-
-```{admonition} TO DO
-:class: dropdown
-In *Nottingham Gazette*, [09 September 1814](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001099%2F18140909&page=3&article=021).
-
-THE NOTTINGHAM GAZETTE
-
-FRIDAY, SEPTEMBER 9. 1814 
-
-... While the *Review* unblushingly advocates in open day the principle—yes—the *principle* upon which they act, the frame-breakers assiduously pursue their midnight work of destruction, and demolished, so late as last Sunday night, between twelve and one o’clock, not less than sixteen cotton and silk frames at Old and New Basford. The villains commenced their operations in the shop of one Smith, in old Basford, where they broke five cotton frames, and discharged a piece, happily without effect, at a man who ventured to look from his window, on hearing a noise. From Smith's they proceeded Ford's shop, in the same village, where they destroyed five more frames, two silk and one cotton. Ford, who is a most industrious man, but in ill health, with a large family, had a stone throw at his head by the villains, which knocked him down. From Ford's, the ruffians went to Mr. Garton's in New Basford, where they broke six cotton frame, one the property Mr. Garton, and another that of his brother, and carried of several articles of property. Mr. Garton had several of his men sleeping in the house, but being without arms, and under the influence of terror and agitation, no resistance was offered to the depredators. On hearing a noise, Mr. Garton got up and asked, "Who is there?" He was answered with an execration, "It is Ned!" In a moment the door was broken open, when he retreated into his bed-room, over which several of his unwelcome visitors kept guard till their accomplices finished their employment. He could distinctly hear a voice from the street, continually saying, "All's well! do your duty, Ned! all's well!" At one time, he concludes, this sentinel or commander had been disturbed by some noise, as he rushed into the house, and ordered the villains to stop! In a few seconds, however, the "All's well" was repeated, and they were ordered to proceed. It is remarkable, that they have left several frames in Mr. Garton's shop untouched. The sixteen frames thus destroyed, are chiefly what are called "Independents;" that is, frames which are let out by persons not actually engaged in the trade. Many families are thus deprived of bread, from the men who worked in them being thrown out of employment, and Mr. Garton, Ford, and Smith, may be considered ruined men. A fellow named Tow `[sic]` has been apprehended on suspicion of being concerned in this last outrage; and is, we understand, to be examined to-morrow. Many circumstances have come to our knowledge which warrant a belief that it is at length likely this dreadful system, so ruinous to the district, will be detected and overturned. It would be at present imprudent to divulge them, and perhaps unjust and injurious to the man in custody; but we trust the Magistrates will exert themselves to the uttermost not to lose the present opportunity of making a close and thorough investigation, and that they will by a conduct neither distinguished by "over-active zeal" nor "supine negligence," nor *misplaced clemency*, entitle themselves to the gratitude of the public on this important occasion. The Society for prosecuting Frame-breakers, also, ought to exert themselves: a clue is afforded them which may lead to important results; and they may answer the ends of their association much more effectually by entering warmly into the present affair, and by giving every facility and encouragement in their power to the prosecution, which we know are much wanted, than they can hope for from merely advertising rewards for the apprehension of unknown depredators. We trust this hint will be taken in good part, and will be attended to, and earnestly hope that the ruinous and disgraceful system of frame-breaking may be speedily overthrown. Legal notices have been given by Messrs. Garton and some others, of their intention to recover their losses from the county.
- 
-We shall probably resume our remarks on Mr. Justice Fletcher next week, and call the attention of our readers to the mischief done here the Injudicious observations of Mr. Justice Bailey. With every respect for the Bench, it is our duty, and perhaps one of our most important duties, to check every departure from his proper sphere by a judge, and to expose the errors which may have led him to minister to the passions and discontents of the criminal and disaffected.
-
-```
-
-TO DO
+Not wanting to credit the *Nottingham Review* for the suggestion of a system of rattle based alarms, perhaps, the *Gazette* exhibited mock disgust that the Review should put the actions of the machine breakers down to an act of *principle*.
 
 ```{admonition} The midnight work of destruction, September 1814
 :class: dropdown
 
-In *Nottingham Gazette*, [Friday 09 September 1814](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001099/18140909/021/0003).
+In *Nottingham Gazette*, [Friday 09 September 1814, p3](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001099/18140909/021/0003).
 
 It is our humiliating and painful duty to record another daring atrocity here. While the *Review* unblushingly advocates in open day the principle—yes—the *principle* upon which they act, the frame-breakers assiduously pursue their midnight work of destruction, and demolished, so late as last Sunday night, between twelve and one o'clock, not less than sixteen cotton and silk frames at Old and New Basford. The villains commenced their operations at the shop of one Smith, in old Basford, where they broke five cotton frames, and discharged a piece, happily without effect, at a man who ventured to look from his window, on hearing a noise. From Smith's they proceeded Ford's shop, in the same village, where they destroyed five more frames, two silk and one cotton. Ford, who is a most industrious man, but in ill health, with a large family, had a stone thrown at his head by the villains, which knocked him down. From Ford's, the ruffians went Mr. Garton's in New Basford, where they broke six cotton frames, one the property of Mr. Garton, and another that of his brother, and carried off several articles of property.
 
@@ -248,9 +226,18 @@ Mr. Garton had several of his men sleeping in the house, but without arms, and u
 ```{admonition} James Towle, committed to gaol, September 1814
 :class: dropdown
 
-In *Nottingham Gazette*, [Friday 16 September 1814](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001099/18140916/015/0003).
+In *Nottingham Gazette*, [Friday 16 September 1814, p3](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001099/18140916/015/0003).
 
 On Saturday last James Towle, of New Basford, was committed to the County Gaol, by the Rev. Dr. Wylde, for trial at the next Assizes, charged with burglariously breaking and entering the dwellinghouse of Thomas Garton, at Basford, in the night of the 5th inst. and therein breaking and destroying six Stocking Frames.
+```
+
+The arrest of Towle appears to have but a hold on attacks by the larger Luddite gangs, providing an opening, perhaps, for "apprentice Luddites", as the following action which resembles some of the original attacks shows.
+
+```{admonition} Apprentice Luddites, October 1814
+:class:dropdown
+In *Nottingham Review*, [07 October 1814, p4](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18141007&page=4&article=041&stringtohighlight=framebreaking).
+
+A rumour having reached us this morning of two frames having been broken in Knob-alley, Narrow-marsh, last night, we repaired to the place, and found that the *needles* of two frames had been injured, which were worked by two apprentice boys; but there were no appearances *exterior* or *interior* to indicate that any person had entered the house for the purpose of framebreaking; nor did Mr. Bowman, who holds the frames, and owns one of them, hear the smallest disturbance in the house.
 ```
 
 ## To Silence a Witness
@@ -259,19 +246,10 @@ Thomas Garton was the leading witness against Towle, and the Luddites knew this.
 
 When the attack came, an entry was forced, and a demand was made for Garton to show himself; as the candles went out, there was confusion, and shots were fired. One of the Luddites, a lad named Samuel Bamford, was killed outright. As the attackers retreated, one of Garton's neighbours, presumably trying to quell the fears of Mrs Garton, who was likely hysterical at the noises she could hear coming from her own home, went to the door to see what was happening. Outside, he was spotted by several of the Luddites who had been posted guards. He was given the option: *"go back inside or have your brains blown out"*. Perhaps Kilby tried to object, or perhaps Mrs Garton joined the fray. But something did happen that led to another shot being fired, killing Kilby instantly.
 
-
-TO DO
-https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18141007&page=4&article=041&stringtohighlight=framebreaking
-Nottingham Review
-
-07 October 1814
-
-A rumour having reached us this morning of two frames having been broken in Knob-alley, Narrow-marsh, last night, we repaired to the place, and found that the *needles* of two frames had been injured, which were worked by two apprentice boys; but there were no appearances *exterior* or *interior* to indicate that any person had entered the house for the purpose of framebreaking; nor did Mr. Bowman, who holds the frames, and owns one of them, hear the smallest disturbance in the house.
-
 ```{admonition} Ambush at Garton's
 :class: dropdown
 
-In *Morning Post*, [Tuesday 18 October 1814](https://www.britishnewspaperarchive.co.uk/viewer/bl/0000174/18141018/008/0003).
+In *Morning Post*, [Tuesday 18 October 1814, p3](https://www.britishnewspaperarchive.co.uk/viewer/bl/0000174/18141018/008/0003).
 
 DREADFUL OUTRAGE.
 
@@ -285,9 +263,9 @@ At the coroner's court, the two deaths received very different verdicts.
 ```{admonition} Wilful murder, and justifiable homicide, October 1814
 :class: dropdown
 
-In *Nottingham Review*, [Friday 21 October 1814](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001100/18141021/040/0004).
+In *Nottingham Review*, [Friday 21 October 1814, p4](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001100/18141021/040/0004).
 
-A most painful task devolves upon us this week, in the having to record and publish to our country, acts of sanguinary violence and assassination, committed in the vicinity of Nottingham, which are disgraceful to the character of Englishment, and to humanity. We allude to the foul and horrid attempt to murder Mr. Thomas Garton, and the actual murder of Mr. William Kilby, committed last Friday evening at New Basford; the circumstances of which have excited universal indignation, and sympathy in this town and neighbourhood. On of the assailants upon Mr. Garton's house (Samuel Bamford, formerly of Basford, but late of Nottingham), met his doom in the very act of commencing the attack, — he was instantaneously killed, by a shot in the head, from those who were stationed in the house for its defence, and fell grasping a pistol in his hand. Inquests were held on the bodies of the deceased, before Mr. Wright, one of the Coroners for the county, at the Plough Inn, in Basford, on Sunday last. From the evidence given, in the case of Samuel Bamford, it appeared, that about five or six weeks ago, an attack was made upon Mr. Garton's house by a number of disguised men, who broke and destroyed several frames. That upon Mr. Garton's information, one man, named James TOWLE, had been committed, and then lay in the county gaol for trial for this offence, at the next assizes,....and that in consequence of such proceeding, threats of violence against Mr. Garton had been expressed, so as to excite in him great apprehension as to his personal safety. That intimation of the probability of an early execution of these threats was providentially received by Mr. Garton, which induced him to be more particularly upon his guard, and to have in his house a force sufficient for its defence. That on Friday evening last, about half-past nine, a forcible attack was made upon the house by a body of men, disguised and armed, (of whose number we cannot learn that any accurate judgement can be formed), three of whom first broke in, (the deceased being one), and were immediately followed by others— that one of them cried out "Damn him, where is he?" and that from some of them three shots were fired in the house before the fire was turned— that the persons stationed to protect the house, then fired in the defence of their lives and of the property of Mr. Garton, and the deceased fell — that several other shots were fired, and at length the assailants retreated and made their escape, under the total darkness into which the house was thrown by the explosions of the fire-arms. The jury, without hesitation, delivered their verdict of—"*Justifiable Homicide.*"
+A most painful task devolves upon us this week, in the having to record and publish to our country, acts of sanguinary violence and assassination, committed in the vicinity of Nottingham, which are disgraceful to the character of Englishmen, and to humanity. We allude to the foul and horrid attempt to murder Mr. Thomas Garton, and the actual murder of Mr. William Kilby, committed last Friday evening at New Basford; the circumstances of which have excited universal indignation, and sympathy in this town and neighbourhood. On of the assailants upon Mr. Garton's house (Samuel Bamford, formerly of Basford, but late of Nottingham), met his doom in the very act of commencing the attack, — he was instantaneously killed, by a shot in the head, from those who were stationed in the house for its defence, and fell grasping a pistol in his hand. Inquests were held on the bodies of the deceased, before Mr. Wright, one of the Coroners for the county, at the Plough Inn, in Basford, on Sunday last. From the evidence given, in the case of Samuel Bamford, it appeared, that about five or six weeks ago, an attack was made upon Mr. Garton's house by a number of disguised men, who broke and destroyed several frames. That upon Mr. Garton's information, one man, named James TOWLE, had been committed, and then lay in the county gaol for trial for this offence, at the next assizes,....and that in consequence of such proceeding, threats of violence against Mr. Garton had been expressed, so as to excite in him great apprehension as to his personal safety. That intimation of the probability of an early execution of these threats was providentially received by Mr. Garton, which induced him to be more particularly upon his guard, and to have in his house a force sufficient for its defence. That on Friday evening last, about half-past nine, a forcible attack was made upon the house by a body of men, disguised and armed, (of whose number we cannot learn that any accurate judgement can be formed), three of whom first broke in, (the deceased being one), and were immediately followed by others— that one of them cried out "Damn him, where is he?" and that from some of them three shots were fired in the house before the fire was turned— that the persons stationed to protect the house, then fired in the defence of their lives and of the property of Mr. Garton, and the deceased fell — that several other shots were fired, and at length the assailants retreated and made their escape, under the total darkness into which the house was thrown by the explosions of the fire-arms. The jury, without hesitation, delivered their verdict of—"*Justifiable Homicide.*"
 
 The case of Mr. William Kilby, excited great interest. It appeared that the deceased (a man of excellent character, industrious habits, and very much respected), was in his own house (about thirty yards from Mr. Garton's), between nine and ten o'clock, on the evening of Friday the 14th instant, and that Mrs. Garton was there...that Mrs. Garton expressing her alarms at the noise heard in the street, the deceased went out to see what was the matter, when he was instantly shot, and fell dead at his own door. It appeared further in evidence, that preceding the firing of the piece which killed the deceased, one of the neighbours who was attracted by the sound of fire-arms from Mr. Garton's, went to the door, and was immediately addressed by a man, who swore at him, and told him to go in and shut his door, or he would blow out his brains...and that another neighbour who also went to his door from the like cause, was similarly threatened and a pistol put to his face. A ball was extracted from the wounds of the deceased, by the surgeon (Mr. Williams), and produced in evidence before the Inquest. The jury found a verdict of... "*Wilful Murder against some person or persons unknown.*"
 
@@ -298,7 +276,7 @@ Following the murder of Kilby, a reward was offered in the name of the King for 
 
 ```{admonition} Offers of a pardon, and a reward, October 1814
 :class: dropdown
-In *Nottingham Gazette*, [Friday 28 October 1814](https://britishnewspaperarchive.co.uk/viewer/bl/0001099/18141028/002/0001).
+In *Nottingham Gazette*, [Friday 28 October 1814, p1](https://britishnewspaperarchive.co.uk/viewer/bl/0001099/18141028/002/0001).
 
 TOWN OF NOTTINGHAM.
 
@@ -323,7 +301,7 @@ With little progress apparently having been made in discovering who was responsi
 
 ```{admonition} Offer of an additional reward, November 1814
 :class: dropdown
-In *Nottingham Gazette*, [Friday 18 November 1814](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001099/18141118/021/0003).
+In *Nottingham Gazette*, [Friday 18 November 1814, p3](https://www.britishnewspaperarchive.co.uk/viewer/bl/0001099/18141118/021/0003).
 
 Murder, &c. at New Basford.
 
@@ -377,7 +355,7 @@ And then, they returned their verdict: *not guilty*. As soon as the crowd of fra
 ```{admonition} James Towle, at Nottingham Lent Assizes, March 1815
 :class: dropdown
 
-In *Nottingham Gazette*, [Friday 24 March 1815](https://www.britishnewspaperarchive.co.uk/viewer/BL/0001099/18150324/008/0002).
+In *Nottingham Gazette*, [Friday 24 March 1815, p2](https://www.britishnewspaperarchive.co.uk/viewer/BL/0001099/18150324/008/0002).
 
 NOTTINGHAM LENT ASSIZES
 
@@ -460,7 +438,7 @@ The judge addressed the prisoner before he left the bar. He said he could not de
 
 ```{admonition} After the verdict, March 1815
 :class: dropdown
-In *Nottingham Gazette*, [Friday 24 March 1815](https://britishnewspaperarchive.co.uk/viewer/bl/0001099/18150324/018/0003).
+In *Nottingham Gazette*, [Friday 24 March 1815, p3](https://britishnewspaperarchive.co.uk/viewer/bl/0001099/18150324/018/0003).
 
 We have given an accurate and very long account the trial of James Towle for framebreaking, who was acquitted; and the verdict was no sooner communicated immense to an immense crowd of framework-knitters and others, who were outside the Court, than they rent the air with the loudest acclamations. The Judge, too, was enthusiastically cheered from the Court to his lodgings. Towle is a little man, and of decent appearance.
 
@@ -474,9 +452,9 @@ The trial of Mr. Sutton, proprietor of the Review, is postponed, we understand t
 
 ```{admonition} Further reports from the trial, March 1815
 :class: dropdown
-In *Nottingham Review*, [Friday 24 March 1815](https://britishnewspaperarchive.co.uk/viewer/BL/0001100/18150324/023/0003?browse=true).
+In *Nottingham Review*, [Friday 24 March 1815, p3](https://britishnewspaperarchive.co.uk/viewer/BL/0001100/18150324/023/0003?browse=true).
 
-Full transcript available as: https://ludditebicentenary.blogspot.com/2015/03/21st-march-1815-trial-of-james-towle.html
+`Full transcript available on the Luddite Bicentenary blog:` [`21st March 1815: The trial of James Towle, for framebreaking, at Nottingham Lent Assizes.`](https://ludditebicentenary.blogspot.com/2015/03/21st-march-1815-trial-of-james-towle.html)
 
 ...
 
