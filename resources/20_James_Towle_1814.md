@@ -140,11 +140,32 @@ This commitment to be directed to the proper peace officer and the gaoler or kee
 
 ## The Luddite Attacks Continue
 
-At the start of July, peace was proclaimed in respect of the war with TO DO
+At the start of June, peace was proclaimed in respect of the war with France.
 
-https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140701&page=4
-Proclamation of the Peace between England and France; Peace Balls and feasts
+```{admonition} Peace!!! June 1814
+:class: dropdown
+In *Nottingham Review*, [Friday, 3 June 1814, p4](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140603&page=4&article=057&stringtohighlight=declaration+peace).
 
+Peace!!!
+
+Review Office, half past Three
+
+LONDON GAZETTE  
+EXTRAORDINARY
+
+FOREIGN OFFICE, JUNE 2, 1814
+
+Mr Planta arrived at this Office late last night from Paris, with the Definitive Treaty of Peace and Amity between his Britannic Majesty and His Most Christian Majesty, signed at Paris on the 30th ultimo, by Viscount Castlereagh, the Earl of Aberdeen, K. T. General Viscount Cathcart, K. T. and Lieutenant-General Sir Charles William Stewart, K. B. Plenipotentiaries of His Majesty; and by the Prince de Benevent, Plenipotentiary of His Most Christian Majesty.
+```
+
+Across the country, formal celebrations and public readings of the King's proclamation of Peace, would follow.
+
+```{admonition} Proclamation of Peace
+:class: dropdown
+In *Nottingham Review*, [Friday, 1 July 1814, p4](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001100%2F18140701&page=4).
+
+PROCLAMATION OF PEACE between Great Britain and France was made by the Right Worshipful the Mayor and the Sheriffs, in this town, (pursuant to his Majesty’s writ) on Wednesday last. A sumptuous breakfast was given on the occasion by the Sheriffs, to a very large company. At twelve, the Mayor, Alderman, Sheriffs, and other Members of the Body Corporate, assembled at the Exchange, and made the first proclamation; immediately after which, the band of the Nottingham Regiment of Local Militia played "God save the King," which was followed by three huzzas from the surrounding assembly. The procession afterwards moved (preceded by the band) to the west of the Market-place, where the proclamation was repeated, and again followed by "God save the King" and three huzzas. From thence they proceeded down Wheeler-gate, and up the Pavement to the Weekday-cross, where the proclamation was again read, and again succeeded by "God save the King" and three huzzas. The procession then passed along the High-pavement, and by St. Mary’s Church, Stoney-street, Carlton-street, and Pelham-street, to the Hen-cross; proclamation was there read a fourth time, and followed as before, by "God save the King," and three huzzas. The cavalcade then passed to the front of the Exchange, where the band again played "God save the King," after which huzzas, three times three, concluded the day’s proclamation. The procession was accompanied by an immense throng of both sexes, and all ages, who, not daunted by the heat or the crowd, bore evident testimony of their warm participation in the rejoicings of the day. At five o’clock, a most respectable company (John Allen, Esq. Mayor, in the chair) sat down to an excellent dinner, at Stubbs’s Hotel, and passed the evening in convivial celebration of the happy re-establishment of PEACE.——The following are some of the toasts:—... —May we live to see in England, as in France, all men equally entitled to hold Offices in the State, whatever may be their religious opinions—The Members for the Town, and Thanks to them for their Opposition to the Corn Bill—The Members for the County—May the time speedily arrive, when no act acknowledged to be morally wrong, shall be deemed politically right.
+```
 
 But the attacks at home continued.
 
